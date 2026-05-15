@@ -1,0 +1,8 @@
+{
+  "name": "VoyageMU",
+  "description": "AI-powered smart tourism ecosystem for Mauritius, transforming travel through intelligent planning and environmental engagement.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
